@@ -1,0 +1,7 @@
+{
+    "model_type": "Clean 64x64 CNN",
+    "input_shape": "64x64x3",
+    "num_classes": 43,
+    "epochs": 25,
+    "batch_size": 64
+}

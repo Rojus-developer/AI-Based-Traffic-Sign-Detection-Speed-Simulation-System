@@ -1,0 +1,20 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Dataset (too large for GitHub)
+dataset/
+
+# Outputs (optional - remove this line if you want to keep results)
+outputs/
+
+# Model files (optional - only if large; .h5/.pt files can be big)
+models/optimized_cnn/*.h5
+models/optimized_cnn/*.pt
+
+# OS/editor junk
+.DS_Store
+.vscode/
